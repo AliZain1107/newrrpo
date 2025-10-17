@@ -5,14 +5,15 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { PlayCircleFilled, PlayCircleFilledRounded, PlayCircleFilledWhite } from '@mui/icons-material';
+import Link from 'next/link';
 
 export default function VideoSection() {
   const [showVideo, setShowVideo] = useState(false);
 
   return (
-    <section className="w-full font-plusJakarta py-4 sm:py-20 bg-white flex flex-col items-center text-center">
+    <section id='media' className="w-full font-plusJakarta py-4 pt-6 sm:py-20 bg-white flex flex-col items-center text-center">
       {/* Title */}
-      <h2 className="text-[#020201] font-semibold text-lg mb-6">
+      <h2 className="text-[#020201] font-extrabold text-lg mb-6">
         Social Media without the Strings
       </h2>
 
@@ -32,9 +33,9 @@ export default function VideoSection() {
         </div>
       </div>
 
-      <button className="mt-8 bg-[#1a7d48] hover:bg-[#16683c] text-white px-6 py-2 rounded-full text-sm font-medium transition">
+      <Link href="/signup" className="mt-8 bg-[#1a7d48] hover:bg-[#16683c] text-white px-6 py-2 rounded-full text-sm font-medium transition">
        Reserve Your Handle
-      </button>
+      </Link>
 
       <div className="mt-10">
         <h3 className="text-[#2B0000] font-extrabold text-4xl md:text-6xl xl:text-7xl">

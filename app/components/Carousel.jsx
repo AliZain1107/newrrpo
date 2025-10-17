@@ -1,10 +1,10 @@
-
 'use client';
 
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { IconButton } from '@mui/material';
-import { ArrowBackIos, ArrowForwardIos } from '@mui/icons-material';
+import { ArrowBack, ArrowBackIos, ArrowBackIosRounded, ArrowBackTwoTone, ArrowForwardIos, ArrowForwardIosRounded } from '@mui/icons-material';
+import { motion } from 'framer-motion'; // 👈 Added
 
 import img1 from '@/assets/gallery-1.png';
 import img2 from '@/assets/gallery-2.png';
@@ -18,10 +18,10 @@ const images = [img1, img2, img3, img4];
 export default function ImageSlider() {
   const [current, setCurrent] = useState(1);
   const [transitioning, setTransitioning] = useState(true);
-  const [isClickable, setIsClickable] = useState(true); 
+  const [isClickable, setIsClickable] = useState(true);
 
   const extendedImages = [images[images.length - 1], ...images, images[0]];
-  const transitionDuration = 700; 
+  const transitionDuration = 700;
 
   const nextSlide = () => {
     if (!isClickable) return;
@@ -62,65 +62,82 @@ export default function ImageSlider() {
     };
   }, [current, extendedImages.length]);
 
-
   return (
     <>
-    <div className="hidden sm:block relative w-full overflow-hidden py-10 bg-[#e6f3eb]">
-      {/* Slides */}
-      <div
-        className="flex transition-transform ease-in-out"
-        style={{
+      {/* DESKTOP SLIDER */}
+      <motion.div
+        className="hidden sm:block font-plusJakarta relative w-full overflow-hidden pt-5 py-10 bg-[#e6f3eb]"
+        initial={{ opacity: 0, y: 40 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1.8, ease: 'easeOut' }}
+        viewport={{ once: true }}
+      >
+
+        <p className='text-center text-4xl pb-4 font-extrabold'>
+          No Feeds. No Ads. No Algorithms
+        </p>
+        {/* Slides */}
+        <div
+          className="flex transition-transform ease-in-out"
+          style={{
             transform: `translateX(-${current * 100}%)`,
             transitionDuration: transitioning ? `${transitionDuration}ms` : '0ms',
-        }}
-      >
-        {extendedImages.map((src, i) => (
-            <div
-            key={i}
-            className="w-[80%] mx-[10%] flex-shrink-0 flex justify-center items-center"
-            >
-            <div className="max-w-4xl w-full flex items-center justify-center">
-              <Image
-                src={src}
-                alt={`Slide ${i}`}
-                className="rounded-2xl shadow-md object-contain"
-                width={800}
-                height={400}
-                />
-            </div>
-          </div>
-        ))}
-      </div>
-
-      {/* Arrows */}
-      <div className="absolute inset-0 flex items-center justify-between px-6">
-        <IconButton
-          onClick={prevSlide}
-          disabled={!isClickable}
-          className={`bg-white/70 hover:bg-white transition ${
-              !isClickable ? 'opacity-50 cursor-not-allowed' : ''
-            }`}
-            >
-          <ArrowBackIos className="text-green-700" />
-        </IconButton>
-
-        <IconButton
-          onClick={nextSlide}
-          disabled={!isClickable}
-          className={`bg-white/70 hover:bg-white transition ${
-            !isClickable ? 'opacity-50 cursor-not-allowed' : ''
-        }`}
+          }}
         >
-          <ArrowForwardIos className="text-green-700" />
-        </IconButton>
-      </div>
+          {extendedImages.map((src, i) => (
+            <motion.div
+              key={i}
+              className="w-[80%] mx-[10%] flex-shrink-0 flex justify-center items-center"
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 1.6 }}
+            >
+              <div className="max-w-4xl w-full flex items-center justify-center">
+                <Image
+                  src={src}
+                  alt={`Slide ${i}`}
+                  className="rounded-2xl shadow-md object-contain"
+                  width={800}
+                  height={400}
+                />
+              </div>
+            </motion.div>
+          ))}
+        </div>
 
-      
-    </div>
+        {/* Arrows */}
+        <div className="absolute inset-0 flex items-center justify-between px-6">
+          <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
+            <IconButton
+              onClick={prevSlide}
+              disabled={!isClickable}
+              className={`bg-white w-8 h-8 rounded-full  hover:bg-white transition ${
+                !isClickable ? 'opacity-50 cursor-not-allowed' : ''
+              }`}
+            >
+              <ArrowBackIosRounded  className=' text-[#0e371f] text-lg' />
+            </IconButton>
+          </motion.div>
 
-    <div className='sm:hidden block'>
+          <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
+            <IconButton
+              onClick={nextSlide}
+              disabled={!isClickable}
+              className={`bg-white/70 hover:bg-white transition ${
+                !isClickable ? 'opacity-50 cursor-not-allowed' : ''
+              }`}
+            >
+               <ArrowForwardIosRounded className=' text-[#0e371f] text-lg' />
+            </IconButton>
+          </motion.div>
+        </div>
+      </motion.div>
+
+      {/* MOBILE SLIDER */}
+      <div className="sm:hidden block">
         <MobileSlider />
-    </div>
+      </div>
     </>
   );
 }
+

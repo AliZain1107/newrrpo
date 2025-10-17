@@ -7,9 +7,9 @@ import Link from 'next/link';
 export default function Page() {
   return (
     <div className=" font-plusJakarta min-h-screen">
-      <div className="container mx-auto p-6">
+      <div className="container mx-auto p-6 pt-20">
         <div className="flex items-center mb-6">
-          <Link href="/" className="mr-4 hidden sm:block">&larr; Back</Link>
+          <Link href="/" className="mr-4 hidden flex items-center justify-center sm:block"><ArrowBackIosNew className='pb-1' fontSize='30'  /> Back</Link>
         </div>
 
         <div className="max-w-4xl mx-auto flex gap-3 pb-6 justify-center items-center">

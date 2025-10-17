@@ -31,7 +31,12 @@ export default function MobileSlider() {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <div className="w-full max-w-md px-1 sm:mx-auto">
+    <div className='bg-[#e6f3eb] pt-4'>
+     <p className='text-center font-plusJakarta  text-2xl pb-4 font-extrabold'>
+          No Feeds. No Ads. No Algorithms
+        </p>
+    <div id='preview' className="w-full  pt-4 max-w-md px-1 min-[440px]:mx-auto">
+     
       {/* Main Swiper */}
       <Swiper
         modules={[Navigation, Pagination, Autoplay, Thumbs]}
@@ -53,8 +58,8 @@ export default function MobileSlider() {
       >
         {images.map((img, i) => (
           <SwiperSlide
-            key={i}
-            className="w-[90%] flex justify-center"
+          key={i}
+          className="w-[90%] flex justify-center"
           >
             <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden shadow-md">
               <Image
@@ -82,13 +87,13 @@ export default function MobileSlider() {
         slidesPerView={4}
         slideToClickedSlide
         className="mt-4 !ml-4 !pl-2 !flex !justify-center !items-center"
-      >
+        >
         {images.map((img, i) => (
           <SwiperSlide key={i} className="!w-auto py-1 !flex !justify-center !items-center">
             <button
               className={`relative w-14  h-14 rounded-lg overflow-hidden border-2 transition-all duration-300 ${
                 activeIndex === i
-                  ? 'border-[#107b49] scale-110'
+                ? 'border-[#107b49] scale-110'
                   : 'border-transparent opacity-60'
               }`}
             >
@@ -106,5 +111,6 @@ export default function MobileSlider() {
         ))}
       </Swiper>
     </div>
+</div>
   );
 }

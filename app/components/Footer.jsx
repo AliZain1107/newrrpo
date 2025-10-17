@@ -51,8 +51,8 @@ export default function Footer() {
 Your conversations stay yours.</p>
 
             <div className='flex gap-4  underline text-sm sm:text-xl'>
-                <Link href="https://scj.com">Privacy Policy</Link>
-                <Link href="https://scj.com" >Terms & Conditions</Link>
+                <Link href="/privacy">Privacy Policy</Link>
+                <Link href="/terms" >Terms & Conditions</Link>
             </div>
             </div>
         </div>

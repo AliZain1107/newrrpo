@@ -72,7 +72,7 @@ export default function HeroSection() {
           href="#"
           className="hidden md:inline-block bg-[#157347] hover:bg-[#11633d] text-white px-5 py-2 rounded-full text-sm font-semibold"
           >
-          Be The First To Try It
+          Reserve Your Handle
         </Link>
             </div>
       </nav>

@@ -4,7 +4,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import { PlayCircleFilledWhite } from '@mui/icons-material';
+import { PlayCircleFilled, PlayCircleFilledRounded, PlayCircleFilledWhite } from '@mui/icons-material';
 
 export default function VideoSection() {
   const [showVideo, setShowVideo] = useState(false);
@@ -24,13 +24,10 @@ export default function VideoSection() {
         <div className="bg-[#5a5555] w-[90%] h-[90%] rounded-lg aspect-video flex items-center justify-center relative shadow-lg mt-[-12px] mb-[12px]">
           <button
             onClick={() => setShowVideo(true)}
-            className="bg-white rounded-full w-14 h-14 flex items-center justify-center hover:scale-110 transition"
+            className=" rounded-full cursor-pointer w-14 h-14 flex items-center justify-center hover:scale-110 transition"
             aria-label="Play Video"
           >
-            <PlayCircleFilledWhite
-              className="text-[#2b2b2b]"
-              style={{ fontSize: 36 }}
-            />
+            <PlayCircleFilledRounded className='!fill-[white]'  style={{fontSize:60}}  />
           </button>
         </div>
       </div>

@@ -31,12 +31,11 @@ export default function MobileSlider() {
   const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <div className="w-full max-w-md mx-auto">
+    <div className="w-full max-w-md px-1 sm:mx-auto">
       {/* Main Swiper */}
       <Swiper
         modules={[Navigation, Pagination, Autoplay, Thumbs]}
         loop={true}
-        loopedSlides={images.length}
         autoplay={false}
         navigation={false}
         pagination={false}
@@ -89,7 +88,7 @@ export default function MobileSlider() {
             <button
               className={`relative w-14  h-14 rounded-lg overflow-hidden border-2 transition-all duration-300 ${
                 activeIndex === i
-                  ? 'border-green-600 scale-110'
+                  ? 'border-[#107b49] scale-110'
                   : 'border-transparent opacity-60'
               }`}
             >

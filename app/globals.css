@@ -38,3 +38,6 @@
              transform: "translateX(-50%)" 
             }
 }
+.swiper-wrapper{
+  margin: auto !important;
+}

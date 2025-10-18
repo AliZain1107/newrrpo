@@ -66,7 +66,7 @@ export default function ImageSlider() {
     <>
       {/* DESKTOP SLIDER */}
       <motion.div
-        className="hidden sm:block font-plusJakarta relative w-full overflow-hidden pt-5 py-10 bg-[#e6f3eb]"
+        className="hidden sm:block font-plusJakarta relative w-full overflow-hidden pt-5 px-[12%] xl:px-[15%] py-10 bg-[#e6f3eb]"
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 1.8, ease: 'easeOut' }}
@@ -106,28 +106,29 @@ export default function ImageSlider() {
         </div>
 
         {/* Arrows */}
-        <div className="absolute inset-0 flex items-center justify-between px-6">
-          <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
+        <div className="absolute inset-0 flex items-center justify-between px-[12%]">
+          <motion.div className='w-8 h-8 rounded-full bg-[#157347]' whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
             <IconButton
               onClick={prevSlide}
               disabled={!isClickable}
-              className={`bg-white w-8 h-8 rounded-full  hover:bg-white transition ${
+              color='white'
+              className={`w-8 h-8 rounded-full transition ${
                 !isClickable ? 'opacity-50 cursor-not-allowed' : ''
               }`}
             >
-              <ArrowBackIosRounded  className=' text-[#0e371f] text-lg' />
+              <ArrowBackIosRounded  className=' text-[#ffffff] text-lg' />
             </IconButton>
           </motion.div>
 
-          <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
+          <motion.div  className='w-8 h-8 flex justify-center items-center rounded-full bg-[#157347]' whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
             <IconButton
               onClick={nextSlide}
               disabled={!isClickable}
-              className={`bg-white/70 hover:bg-white transition ${
+              className={` transition ${
                 !isClickable ? 'opacity-50 cursor-not-allowed' : ''
               }`}
             >
-               <ArrowForwardIosRounded className=' text-[#0e371f] text-lg' />
+               <ArrowForwardIosRounded className=' text-[#ffffff] text-lg' />
             </IconButton>
           </motion.div>
         </div>

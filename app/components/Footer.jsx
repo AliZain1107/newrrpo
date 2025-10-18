@@ -47,7 +47,7 @@ export default function Footer() {
                  <p className="text-[#000000] mt-4 text-2xl font-extrabold leading-relaxed">
             Legal
           </p>
-          <p className='text-xl sm:text-2xl lg:text-3xl font-normal'>Built with privacy at the core. <br />
+          <p className='text-xl sm:text-2xl lg:text-2xl font-normal'>Built with privacy at the core. <br />
 Your conversations stay yours.</p>
 
             <div className='flex gap-4  underline text-sm sm:text-xl'>

@@ -20,11 +20,11 @@ export default function TrustedBy() {
                 <Image alt='abs' width={50} src={img2} />
             </div>
             <div>
-                <Image alt='abs' width={60} src={img3} />
+                <Image alt='abs' width={80} src={img3} />
             </div>
-            <div>
+            {/* <div>
                 <Image alt='abs' width={100} src={img4} />
-            </div>
+            </div> */}
         </div>
     </div>
   )

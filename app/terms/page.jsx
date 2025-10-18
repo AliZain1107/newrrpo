@@ -24,18 +24,18 @@ export default function Page() {
         <div className="bg-white pl-[2%] sm:pl-[20%] p-6 rounded-lg ">
           <div className="flex items-start">
             <div>
-              <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold">1. Overview</h2>
-              <p className="font-medium text-2xl">Panpalz is a private social media platform designed for members aged 18 and older. By accessing or using PanPalz, you agree to these Terms and Conditions. If you do not agree, you may not use the app.</p>
-              <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">2. Eligibility</h2>
-              <div className="font-medium text-2xl ">
+              <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold">1. Overview</h2>
+              <p className="font-medium text-xl">Panpalz is a private social media platform designed for members aged 18 and older. By accessing or using PanPalz, you agree to these Terms and Conditions. If you do not agree, you may not use the app.</p>
+              <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">2. Eligibility</h2>
+              <div className="font-medium text-xl ">
                 <p >By using PanPat, you acknowledge and confirm:</p>
-                <ul className="list-disc pl-[2%] pt-6 py-4 text-2xl ml-6">
+                <ul className="list-disc pl-[2%] pt-6 py-4 text-xl ml-6">
                   <li>You are at least 18 years old.</li>
                   <li>You are responsible for providing accurate information regarding your eligibility.</li>
                 </ul>
               </div>
-              <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">3. Members Responsibility</h2>
-              <ul className="list-disc font-medium pl-[2%] text-2xl ">
+              <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">3. Members Responsibility</h2>
+              <ul className="list-disc font-medium pl-[2%] text-xl ">
                 <li>PanPalz is a private platform; do not share personal or identifiable information with other members.
                 </li>
                 <li>Interactions with others, including conversations, are solely your responsibility. Exercise caution and sound judgment.
@@ -46,19 +46,19 @@ export default function Page() {
                 </li>
                
               </ul>
-              <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">4. Limitation of Liability</h2>
-              <ul className="list-disc pl-[2%]  text-2xl ">
-                <li className='font-medium text-2xl'>PanPalz is not responsible for member-generated content or the behavior of other members.</li>
-                <li className='font-medium text-2xl'>PanPalz does not guarantee the safety, compatibility, or truthfulness of any member.
+              <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">4. Limitation of Liability</h2>
+              <ul className="list-disc pl-[2%]  text-xl ">
+                <li className='font-medium text-xl'>PanPalz is not responsible for member-generated content or the behavior of other members.</li>
+                <li className='font-medium text-xl'>PanPalz does not guarantee the safety, compatibility, or truthfulness of any member.
                 </li>
-                <li className='font-medium text-2xl'>PanPalz is not liable for any direct, indirect, incidental, or consequential damages resulting from your use of the app or your interactions with others.
+                <li className='font-medium text-xl'>PanPalz is not liable for any direct, indirect, incidental, or consequential damages resulting from your use of the app or your interactions with others.
                 </li>
               </ul>
-              <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">5. GDPR Compliance and Data Protection</h2>
+              <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">5. GDPR Compliance and Data Protection</h2>
 
-              <p className="font-medium text-2xl">PanPalz values your privacy and complies with the General Data Protection Regulation (GDPR). Your personal data will only be used for the operation of the app as outlined in our Privacy Policy. You have the right to:</p>
+              <p className="font-medium text-xl">PanPalz values your privacy and complies with the General Data Protection Regulation (GDPR). Your personal data will only be used for the operation of the app as outlined in our Privacy Policy. You have the right to:</p>
 
-              <ul className='pl-[4%] text-2xl font-medium py-4 list-disc'>
+              <ul className='pl-[4%] text-xl font-medium py-4 list-disc'>
                 <li>
                   Access your data.
                 </li>
@@ -66,13 +66,13 @@ export default function Page() {
                   Request the correction or deletion of your data.
                 </li>
               </ul>
-              <p className="font-medium text-2xl">Withdraw consent for data processing at any time.For any data-related inquiries or concerns, contact us at privacy@panpalz.com.
+              <p className="font-medium text-xl">Withdraw consent for data processing at any time.For any data-related inquiries or concerns, contact us at privacy@panpalz.com.
 
               </p>
-              <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">6. Prohibited Activities</h2>
-              <div className="font-medium text-2xl ">
+              <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">6. Prohibited Activities</h2>
+              <div className="font-medium text-xl ">
                 <p>By using PanPalz, you agree not to:</p>
-                <ul className="list-disc pl-[2%] pt-6 py-4 text-2xl ml-6">
+                <ul className="list-disc pl-[2%] pt-6 py-4 text-xl ml-6">
                <li>Engage in hate speech, discrimination, harassment, threats, or violence.
                </li>
                <li>Share explicit, illegal, or harmful content, including child exploitation, self-harm, or violent imagery.
@@ -85,10 +85,10 @@ export default function Page() {
                </li>
                 </ul>
               </div>
-              <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">7. Account Termination</h2>
-              <div className="font-medium text-2xl ">
+              <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">7. Account Termination</h2>
+              <div className="font-medium text-xl ">
                 <p>By using PanPalz, you agree not to:</p>
-<ul className="list-disc pl-[2%] pt-6 py-4 text-2xl ml-6">
+<ul className="list-disc pl-[2%] pt-6 py-4 text-xl ml-6">
                <li>Engage in hate speech, discrimination, harassment, threats, or violence.
                </li>
                <li>Share explicit, illegal, or harmful content, including child exploitation, self-harm, or violent imagery.
@@ -101,17 +101,17 @@ export default function Page() {
                </li>
                 </ul>
               </div>
-              <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">8. Indemnity</h2>
-              <p className="font-medium text-2xl"> You agree to indemnify and hold PanPalz harmless from any claims, losses, or damages arising from your use of the app, your interactions with other members, or your breach of these Terms.</p>
+              <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">8. Indemnity</h2>
+              <p className="font-medium text-xl"> You agree to indemnify and hold PanPalz harmless from any claims, losses, or damages arising from your use of the app, your interactions with other members, or your breach of these Terms.</p>
              
-              <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">9. Dispute Resolution</h2>
-              <p className="font-medium text-2xl">Any disputes arising under these Terms will first be resolved through informal negotiation. If unresolved, disputes shall be settled through binding arbitration in Texas, waiving the right to a court trial or class-action lawsuit.</p>
+              <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">9. Dispute Resolution</h2>
+              <p className="font-medium text-xl">Any disputes arising under these Terms will first be resolved through informal negotiation. If unresolved, disputes shall be settled through binding arbitration in Texas, waiving the right to a court trial or class-action lawsuit.</p>
 
-               <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">10. Updates to the Terms and Conditions</h2>
-              <p className="font-medium text-2xl">PanPalz may update these Terms at any time. We will notify members of significant changes through the app. Continued use of the app after changes indicates acceptance of the updated Terms.</p>
+               <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">10. Updates to the Terms and Conditions</h2>
+              <p className="font-medium text-xl">PanPalz may update these Terms at any time. We will notify members of significant changes through the app. Continued use of the app after changes indicates acceptance of the updated Terms.</p>
 
-               <h2 className="text-3xl xl:text-4xl 2xl:text-5xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">11. Governing Law</h2>
-              <p className="font-medium text-2xl">These Terms shall be governed by the laws of Delaware, without regard to conflict of law principles.</p>
+               <h2 className="text-2xl xl:text-2xl 2xl:text-2xl  sm:pb-8 sm:pt-4 py-2 font-extrabold mt-4">11. Governing Law</h2>
+              <p className="font-medium text-xl">These Terms shall be governed by the laws of Delaware, without regard to conflict of law principles.</p>
             </div>
           </div>
         </div>

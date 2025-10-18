@@ -33,7 +33,7 @@ export default function VideoSection() {
         </div>
       </div>
 
-      <Link href="/signup" className="mt-8 bg-[#1a7d48] hover:bg-[#16683c] text-white px-6 py-2 rounded-full text-sm font-medium transition">
+      <Link href="signup" className="mt-8 bg-[#1a7d48] hover:bg-[#16683c] text-white px-6 py-2 rounded-full text-sm font-medium transition">
        Reserve Your Handle
       </Link>
 

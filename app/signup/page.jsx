@@ -1,7 +1,6 @@
 "use client";
 import { useState } from "react";
 import { motion } from "framer-motion";
-import Checkbox from "@mui/material/Checkbox";
 import img from "@/assets/logo-lrg.svg";
 import Image from "next/image";
 import Link from "next/link";
@@ -22,12 +21,13 @@ export default function Page() {
   };
 
   return (
-    <div className="min-h-screen font-plusJakarta flex flex-col items-center justify-center bg-[#f2f8f5] text-center px-4">
+    <>
+    <div className="min-h-screen pt-24 font-plusJakarta flex flex-col items-center justify-center bg-gradient-to-b from-[#dbf5e8] via-[white] to-[white] pb-8 text-center px-0">
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
-        className="w-full max-w-sm rounded-2xl p-3 min-[380px]:p-6"
+        className="w-full max-w-sm rounded-2xl px-0"
       >
         <Image
           src={img}
@@ -40,7 +40,6 @@ export default function Page() {
 
         {!submitted ? (
           <>
-            {/* ✅ New Mailchimp Embed */}
             <div onSubmit={handleMailchimpSubmit}>
               <MailchimpForm />
             </div>
@@ -51,7 +50,7 @@ export default function Page() {
             <Link
               href="/"
               type="button"
-              className="w-full mt-8 border-2 px-6 border-[#0b7945] text-[#157347] font-semibold py-2 rounded-full hover:bg-green-50 transition-all"
+              className="w-full block mt-4 border-2 px-6 border-[#0b7945] text-[#157347] font-semibold py-2 rounded-full hover:bg-green-50 transition-all"
             >
               Homepage
             </Link>
@@ -74,5 +73,6 @@ export default function Page() {
         )}
       </motion.div>
     </div>
+        </>
   );
 }

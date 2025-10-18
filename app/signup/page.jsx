@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import img from "@/assets/logo-lrg.svg";
 import Image from "next/image";
 import Link from "next/link";
-import MailchimpForm from "../components/MailChimpForm";
+// import MailchimpForm from "../components/MailChimpForm";
 
 export default function Page() {
   const [submitted, setSubmitted] = useState(false);
@@ -36,7 +36,7 @@ export default function Page() {
         {!submitted ? (
           <>
             <div onSubmit={handleMailchimpSubmit}>
-              <MailchimpForm />
+              {/* <MailchimpForm /> */}
             </div>
 
            

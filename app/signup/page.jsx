@@ -7,7 +7,7 @@ import Link from "next/link";
 import MailchimpForm from "../components/MailChimpForm";
 
 export default function Page() {
-const [submitted, setSubmitted] = useState(false)
+// const [submitted, setSubmitted] = useState(false)
 
   return (
     <>
@@ -30,7 +30,7 @@ const [submitted, setSubmitted] = useState(false)
       
           <>
             <div >
-              <MailchimpForm  setSubmitted={()=>setSubmitted(true)} />
+              <MailchimpForm  />
             </div>
             {/* Homepage Button */}
             <Link

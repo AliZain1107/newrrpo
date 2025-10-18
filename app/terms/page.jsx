@@ -1,5 +1,5 @@
 import img from '@/assets/Screen4_Final.png'
-import { ArrowBack, ArrowBackIosNew, ArrowBackIosSharp, ArrowBackIosTwoTone } from '@mui/icons-material';
+import {  ArrowBackIosNew, ArrowBackIosTwoTone } from '@mui/icons-material';
 import Image from 'next/image';
 import Link from 'next/link';
 

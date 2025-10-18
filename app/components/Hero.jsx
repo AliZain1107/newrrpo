@@ -21,7 +21,7 @@ export default function HeroSection() {
       id="home"
       className="relative font-plusJakarta bg-[#fff] py-20 pt-28 md:py-28 overflow-hidden"
     >
-      <div className="container mx-auto px-6 xl:pl-[18%] flex flex-col-reverse lg:flex-row items-center justify-between gap-10">
+      <div className="container mx-auto px-6 xl:pl-[10%] flex flex-col-reverse lg:flex-row items-center justify-between gap-10">
         
         {/* LEFT CONTENT */}
         <motion.div

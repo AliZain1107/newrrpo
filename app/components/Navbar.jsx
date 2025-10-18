@@ -58,7 +58,7 @@ export default function Navbar() {
 
         {/* Desktop Menu */}
         <div className="hidden md:flex items-center gap-6">
-          <ul className="flex items-center gap-8 font-medium text-gray-800">
+          <ul className="flex items-center gap-8 font-bold text-lg text-gray-800">
             <li><Link href="/#home" scroll={true}>Home</Link></li>
             <li><Link href="/#preview" scroll={true}>Preview</Link></li>
             <li><Link href="/#media" scroll={true}>Media</Link></li>

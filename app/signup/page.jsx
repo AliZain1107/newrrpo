@@ -4,16 +4,10 @@ import { motion } from "framer-motion";
 import img from "@/assets/logo-lrg.svg";
 import Image from "next/image";
 import Link from "next/link";
-// import MailchimpForm from "../components/MailChimpForm";
+import MailchimpForm from "../components/MailChimpForm";
 
 export default function Page() {
-  const [submitted, setSubmitted] = useState(false);
-
-  const handleMailchimpSubmit = (e) => {
-    // Prevent submission if checkbox isn’t checked
-      setSubmitted(true);
-
-  };
+const [submitted, setSubmitted] = useState(false)
 
   return (
     <>
@@ -33,14 +27,11 @@ export default function Page() {
         <h1 className="text-5xl font-extrabold text-[#157347]">PanPalz</h1>
         <p className="mt-1 text-gray-700 text-lg font-semibold">01.01.26</p>
 
-        {!submitted ? (
+      
           <>
-            <div onSubmit={handleMailchimpSubmit}>
-              {/* <MailchimpForm /> */}
+            <div >
+              <MailchimpForm  setSubmitted={()=>setSubmitted(true)} />
             </div>
-
-           
-
             {/* Homepage Button */}
             <Link
               href="/"
@@ -50,22 +41,8 @@ export default function Page() {
               Homepage
             </Link>
           </>
-        ) : (
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="mt-8"
-          >
-            <p className="text-2xl font-semibold text-[#157347]">Submitted!</p>
-            <Link
-              href="/"
-              className="w-full mt-8 px-6 border-2 border-[#0b7945] text-[#157347] font-semibold py-2 rounded-full hover:bg-green-50 transition-all"
-            >
-              Homepage
-            </Link>
-          </motion.div>
-        )}
+        
+    
       </motion.div>
     </div>
         </>

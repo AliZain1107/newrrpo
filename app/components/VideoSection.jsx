@@ -4,7 +4,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import { PlayCircleFilled, PlayCircleFilledRounded, PlayCircleFilledWhite } from '@mui/icons-material';
+import { PlayCircleFilledRounded, } from '@mui/icons-material';
 import Link from 'next/link';
 
 export default function VideoSection() {

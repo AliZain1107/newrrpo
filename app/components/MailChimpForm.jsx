@@ -65,9 +65,10 @@ export default function MailchimpForm() {
       transition={{ duration: 0.6 }}
       className="mt-6 flex flex-col bg-white  mx-auto items-center w-full "
     > 
+          <h2 className="sm:text-2xl px-3 text-xl self-start pt-4 font-bold pb-2">Subscribe</h2>
+
       <p className="text-sm !text-end self-end text-gray-700 mb-3"> <span className="text-red-500">*</span>indicated required</p>
 
-      Name
       <div className="w-full text-start mb-3">
         <label className="text-base text-start text-gray-900  pl-1">Name</label>
         <input

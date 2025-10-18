@@ -7,17 +7,12 @@ import Link from "next/link";
 import MailchimpForm from "../components/MailChimpForm";
 
 export default function Page() {
-  const [checked, setChecked] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
   const handleMailchimpSubmit = (e) => {
     // Prevent submission if checkbox isn’t checked
-    if (!checked) {
-      e.preventDefault();
-      alert("Please agree to receive updates before submitting.");
-    } else {
       setSubmitted(true);
-    }
+
   };
 
   return (
